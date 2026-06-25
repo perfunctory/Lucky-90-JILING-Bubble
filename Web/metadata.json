@@ -1,0 +1,6 @@
+{
+  "name": "Lucky 90 JILING Bubble",
+  "description": "A hyper-tactile glassmorphism candy bubble merging game with juicy physics, fluid animations, custom skins, boss challenges, and Web Audio synthesized pop effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
